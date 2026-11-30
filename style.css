@@ -11,9 +11,10 @@ header {
   border-bottom: 2px solid #e2b857;
 }
 
-nav li {
-  display: inline-block;
-  margin: 0 15px;
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
   list-style-type: none;
   padding: 0;
 }
@@ -29,8 +30,31 @@ nav a {
   padding: 20px;
 }
 
+.delanteros{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.medios{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.defensas{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.portero {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
 .card {
-  display: inline-block;
   width: 220px;
   background-color: #1e2230;
   border: 2px solid #e2b857;
@@ -45,7 +69,7 @@ nav a {
 
 .card img {
   width: 100%;
-  height: 250px;
+  object-fit: contain;
 }
 
 .card h3 {
@@ -57,19 +81,6 @@ footer {
   padding: 20px;
 }
 
-
-.defensas{
-    
-}
-
-.medios{
-
-}
-
-.delanteros{
-
-}
-
-.portero{
-
+a {
+  color: #ffffff;
 }
